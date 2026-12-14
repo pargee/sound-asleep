@@ -1,0 +1,60 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "sound asleep",
+      "intents": [
+        {
+          "name": "PlaySoundIntent",
+          "slots": [
+            {
+              "name": "SoundName",
+              "type": "SOUND_NAME"
+            }
+          ],
+          "samples": [
+            "play {SoundName}",
+            "start {SoundName}",
+            "put on {SoundName}",
+            "play some {SoundName}",
+            "turn on {SoundName}",
+            "play {SoundName} sounds",
+            "play {SoundName} noise",
+            "I want {SoundName}",
+            "play"
+          ]
+        },
+        { "name": "AMAZON.PauseIntent", "samples": [] },
+        { "name": "AMAZON.ResumeIntent", "samples": [] },
+        { "name": "AMAZON.CancelIntent", "samples": [] },
+        { "name": "AMAZON.StopIntent", "samples": [] },
+        { "name": "AMAZON.HelpIntent", "samples": [] },
+        { "name": "AMAZON.FallbackIntent", "samples": [] },
+        { "name": "AMAZON.NavigateHomeIntent", "samples": [] },
+        { "name": "AMAZON.NextIntent", "samples": [] },
+        { "name": "AMAZON.PreviousIntent", "samples": [] },
+        { "name": "AMAZON.LoopOnIntent", "samples": [] },
+        { "name": "AMAZON.LoopOffIntent", "samples": [] },
+        { "name": "AMAZON.ShuffleOnIntent", "samples": [] },
+        { "name": "AMAZON.ShuffleOffIntent", "samples": [] },
+        { "name": "AMAZON.StartOverIntent", "samples": [] },
+        { "name": "AMAZON.RepeatIntent", "samples": [] }
+      ],
+      "types": [
+        {
+          "name": "SOUND_NAME",
+          "values": [
+            { "name": { "value": "brown noise", "synonyms": ["brown", "brownian"] } },
+            { "name": { "value": "white noise", "synonyms": ["white"] } },
+            { "name": { "value": "pink noise", "synonyms": ["pink"] } },
+            { "name": { "value": "rain", "synonyms": ["rain sounds", "rainfall", "raining"] } },
+            { "name": { "value": "ocean", "synonyms": ["ocean waves", "waves", "sea", "ocean sounds"] } },
+            { "name": { "value": "forest", "synonyms": ["forest sounds", "birds", "bird sounds", "nature"] } },
+            { "name": { "value": "creek", "synonyms": ["creek sounds", "stream", "babbling brook", "brook", "running water"] } },
+            { "name": { "value": "thunderstorm", "synonyms": ["thunder", "storm", "thunderstorms"] } },
+            { "name": { "value": "fan", "synonyms": ["fan noise", "fan sound", "box fan", "ceiling fan"] } }
+          ]
+        }
+      ]
+    }
+  }
+}

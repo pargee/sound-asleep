@@ -1,0 +1,9 @@
+node_modules/
+.ask/
+.claude/
+audio/output/
+audio/source/
+*.mp3
+*.wav
+*.flac
+.DS_Store

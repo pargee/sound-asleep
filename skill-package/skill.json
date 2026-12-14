@@ -1,0 +1,41 @@
+{
+  "manifest": {
+    "publishingInformation": {
+      "locales": {
+        "en-US": {
+          "summary": "Play sleep sounds for the family.",
+          "examplePhrases": [
+            "Alexa, open Sound Asleep",
+            "Alexa, ask Sound Asleep to play rain",
+            "Alexa, ask Sound Asleep to play brown noise"
+          ],
+          "name": "Sound Asleep",
+          "description": "Plays looping sleep sounds: brown noise, white noise, pink noise, rain, ocean, forest, creek, thunderstorm, and fan."
+        }
+      },
+      "isAvailableWorldwide": false,
+      "testingInstructions": "Say 'Alexa, open Sound Asleep' then 'play brown noise'.",
+      "category": "STREAMING_SERVICE",
+      "distributionCountries": [
+        "US"
+      ]
+    },
+    "apis": {
+      "custom": {
+        "interfaces": [
+          {
+            "type": "AUDIO_PLAYER"
+          }
+        ]
+      }
+    },
+    "manifestVersion": "1.0",
+    "privacyAndCompliance": {
+      "allowsPurchases": false,
+      "usesPersonalInfo": false,
+      "isChildDirected": false,
+      "isExportCompliant": true,
+      "containsAds": false
+    }
+  }
+}
